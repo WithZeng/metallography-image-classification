@@ -1,0 +1,31 @@
+# 忽略数据集
+# Datasets are usually large and should not be versioned.
+dataset/
+datasets/
+
+# 忽略训练好的模型
+# Trained models are large binary files. Use Git LFS or a model registry if needed.
+models/
+models_resnet18/
+models_resnet34/
+
+# 忽略评估结果和日志
+# These are generated artifacts, not source code.
+resnet18_evaluation_results/
+resnet34_evaluation_results/
+prediction_results/
+*.log
+
+# 忽略 Python 缓存和虚拟环境
+# Standard Python ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# 忽略 IDE/编辑器 配置文件
+.vscode/
+.idea/
